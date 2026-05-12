@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Entrance | Code to the Party</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bouncer-page">
+    <div class="overlay"></div>
+    
+    <div class="container">
+        <h1>ACCESS CONTROL</h1>
+        
+        <p class="narrative">The bouncer stops you. You must show the secret sign to enter the party.</p>
+        
+        <div class="bouncer-hint">
+            <div class="bubble">
+                <p><strong>HINT:</strong> Show the 'Peace' sign to prove you're cool enough.</p>
+            </div>
+            <div class="pointer"></div>
+        </div>
+
+        <div id="webcam-container"></div>
+        
+        <button id="snap-btn" onclick="predict()">
+            <img src="camera-icon.png" alt="icon" class="btn-icon">
+            TAKE PICTURE
+        </button>
+
+        <div id="status-message"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
